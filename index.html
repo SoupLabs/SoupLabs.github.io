@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoupLabs: software by Soup</title>
+<meta name="description" content="The portfolio of Soup, a software development student who builds small, original software.">
+<meta property="og:title" content="SoupLabs: software by Soup">
+<meta property="og:description" content="A language that grows plants, a café that explains web traffic, and other small, original software.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://souplabs.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23c43620'/><path d='M5 15h22a11 11 0 0 1-22 0z' fill='%23fff'/><path d='M16 15V8m0 3q-6 0-6-6 6 0 6 6 0-4 6-4 0 5-6 5' stroke='%23ffcf70' stroke-width='1.5' fill='%23ffcf70'/></svg>">
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="hero">
+  <nav aria-label="Main">
+    <a class="mark" href="./">SoupLabs</a>
+    <a href="#work">Projects</a>
+    <a href="#about">About</a>
+    <a href="https://github.com/SoupLabs">GitHub</a>
+  </nav>
+  <div class="intro">
+    <h1>Small software with odd ideas inside.</h1>
+    <p>I'm Soup, a software development student. The garden in this bowl is growing right now, from Sprout, a tiny programming language you can try below.</p>
+    <button id="regrow">Grow a new one</button>
+  </div>
+  <div class="bowl">
+    <canvas id="garden" role="img" aria-label="Flowers growing out of a soup bowl"></canvas>
+    <svg viewBox="0 0 600 210" aria-hidden="true">
+      <path d="M20 14h560c0 100-90 168-190 176H210C110 182 20 114 20 14z" fill="#fff"/>
+      <path d="M20 14h560c0 12-1 24-4 35H24c-3-11-4-23-4-35z" fill="#ffcf70"/>
+      <rect x="200" y="186" width="200" height="16" rx="4" fill="#fff"/>
+    </svg>
+  </div>
+</header>
+
+<main id="work">
+  <article class="feature">
+    <div class="show">
+      <pre id="sproutCode" tabindex="0" aria-label="Sprout program"></pre>
+      <canvas id="sproutPlant" role="img" aria-label="Fern grown by the program beside it"></canvas>
+    </div>
+    <div class="tell">
+      <h2>Sprout</h2>
+      <p class="lead">A tiny programming language that grows plants.</p>
+      <p>It has its own lexer, parser and interpreter, with no libraries. When you make a mistake, it points at the exact spot and suggests a fix.</p>
+      <p class="made">JavaScript, language design, Canvas and SVG</p>
+      <p class="links"><a class="go" href="https://souplabs.github.io/sprout-lang/">Try Sprout</a> <a href="https://github.com/SoupLabs/sprout-lang">Code</a></p>
+    </div>
+  </article>
+
+  <article class="feature flip">
+    <div class="show cafe">
+      <canvas id="cafe" role="img" aria-label="Live simulation of customers lining up at a café"></canvas>
+      <p><span id="cafePlan"></span> <span id="cafeScore"></span></p>
+    </div>
+    <div class="tell">
+      <h2>Rush Hour Café</h2>
+      <p class="lead">Learn how websites survive a crowd by running a coffee shop.</p>
+      <p>Pick how customers line up and see who gives up waiting. Each plan is a real way to balance web traffic, tested on the same simulated customers so the comparison is fair.</p>
+      <p class="made">JavaScript, simulation, system design</p>
+      <p class="links"><a class="go" href="https://souplabs.github.io/rush-hour-cafe/">Run the café</a> <a href="https://github.com/SoupLabs/rush-hour-cafe">Code</a></p>
+    </div>
+  </article>
+
+  <article class="feature">
+    <div class="show terminal">
+<pre tabindex="0" aria-label="Example output from readme-rot">$ readme-rot
+README.md:7   <b>assets/desktop-preview.png does not exist</b>
+README.md:24  <b>package.json has no "biuld" script</b>
+              Did you mean "build"?
+README.md:31  <b>There is no heading for #instalation</b>
+              Did you mean "installation"?
+
+Found 3 problems in 2 files.</pre>
+    </div>
+    <div class="tell">
+      <h2>readme-rot</h2>
+      <p class="lead">Finds the parts of your instructions that stopped being true.</p>
+      <p>It checks a project's docs against its real files, scripts and headings, and can run on every pull request. The first time I ran it, it caught a missing image in one of my own projects.</p>
+      <p class="made">Python, command line, GitHub Actions</p>
+      <p class="links"><a class="go" href="https://github.com/SoupLabs/readme-rot">See how it works</a></p>
+    </div>
+  </article>
+
+  <section class="pair" aria-label="More projects">
+    <article>
+      <img src="images/corner-store-report.jpg" width="1200" height="750" loading="lazy" alt="Chart of weekend sales per worker, busiest from 9 am to noon">
+      <h2>Corner Store Report</h2>
+      <p>Turns a made-up shop's messy sales records into one page with two clear changes, worth about $5,200 a year. Uses Python and SQL.</p>
+      <p class="links"><a class="go" href="https://github.com/SoupLabs/corner-store-report/blob/main/REPORT.md">Read the report</a> <a href="https://github.com/SoupLabs/corner-store-report">Code</a></p>
+    </article>
+    <article>
+      <img src="images/fix-it-first.jpg" width="1200" height="750" loading="lazy" alt="Fix It First asking whether the internet works on another device">
+      <h2>Fix It First</h2>
+      <p>Computer help, one question at a time. When it can't solve the problem, it writes clear notes for whoever helps next.</p>
+      <p class="links"><a class="go" href="https://souplabs.github.io/fix-it-first/">Get help</a> <a href="https://github.com/SoupLabs/fix-it-first">Code</a></p>
+    </article>
+    <article>
+      <img src="images/receipt-rewind.jpg" width="1200" height="750" loading="lazy" alt="Receipt Rewind showing totals spent and saved, and purchases sorted by return deadline">
+      <h2>Receipt Rewind</h2>
+      <p>Tracks return deadlines and price drops, and can read a photo of your receipt. Everything stays in your browser.</p>
+      <p class="links"><a class="go" href="https://souplabs.github.io/receipt-rewind/">Open the app</a> <a href="https://github.com/SoupLabs/receipt-rewind">Code</a></p>
+    </article>
+    <article>
+      <img src="images/ghost-hunter.jpg" width="1200" height="750" loading="lazy" alt="Subscription Ghost Hunter showing monthly and yearly spending and a renewal warning">
+      <h2>Subscription Ghost Hunter</h2>
+      <p>Finds the subscriptions haunting your wallet, warns you before they renew, and writes the cancellation email.</p>
+      <p class="links"><a class="go" href="https://souplabs.github.io/subscription-ghost-hunter/">Open the app</a> <a href="https://github.com/SoupLabs/subscription-ghost-hunter">Code</a></p>
+    </article>
+  </section>
+</main>
+
+<footer id="about">
+  <div>
+    <h2>About me</h2>
+    <p>I'm studying software development and building things as I learn. I like ideas that sound a little strange and turn out to be useful.</p>
+    <p>I build with AI coding tools. Every project here has its code in the open, so you can see exactly how it works.</p>
+  </div>
+  <p class="contact"><a href="https://github.com/SoupLabs">Find me on GitHub</a></p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
